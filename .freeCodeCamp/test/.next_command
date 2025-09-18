@@ -248,3 +248,4 @@ VAR="hello world"
 echo
 echo VAR
 echo $VAR
+[[ $VAR == "hello world" ]]
