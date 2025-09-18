@@ -148,3 +148,5 @@ sleep 3
 ./countdown.sh 10
 sleep 1
 ./countdown.sh 3
+./conutdown.sh 3
+./countdown.sh 3
