@@ -145,3 +145,5 @@ man
 man man
 man sleep
 sleep 3
+./countdown.sh 10
+sleep 1
