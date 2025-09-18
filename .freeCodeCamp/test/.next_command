@@ -218,3 +218,4 @@ chmod +x fortune.sh
 nano fortune.sh
 nano fortune.sh
 nano fortune.sh
+./fortune.sh
