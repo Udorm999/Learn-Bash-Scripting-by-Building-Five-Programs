@@ -273,3 +273,4 @@ type read
 tpr if
 type if
 type then
+type bash
