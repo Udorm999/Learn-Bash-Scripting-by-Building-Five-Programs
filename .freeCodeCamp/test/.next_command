@@ -270,3 +270,5 @@ help type
 type echo
 read
 type read
+tpr if
+type if
