@@ -204,3 +204,6 @@ declare -p
 declare -p 3
 declare -p J
 declare -p RANDOM
+echo $RAMDOM
+echo $RANDOM%75
+echo $(( RANDOM % 75 ))
