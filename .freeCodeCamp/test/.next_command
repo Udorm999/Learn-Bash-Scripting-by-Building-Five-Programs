@@ -140,3 +140,7 @@ help
 __vsc_prompt_cmd_original
 ls --color=auto /
 ls --color=auto /bin
+,an
+man
+man man
+man sleep
