@@ -133,3 +133,4 @@ nano countdown.sh
 3
 ./countdown.sh 3
 ./countdown.sh 0
+help
