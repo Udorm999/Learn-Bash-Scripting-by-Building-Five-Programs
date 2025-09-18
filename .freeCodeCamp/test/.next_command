@@ -46,3 +46,4 @@ bash questionnaire.sh
 which bash
 ./questonnaire.sh
 ./questionnaire.sh
+ls --color=auto -l
