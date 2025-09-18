@@ -72,3 +72,4 @@ nano countdown.sh
 nano countdown.sh
 echo $*
 nano countdown.sh
+./countdown.sh
