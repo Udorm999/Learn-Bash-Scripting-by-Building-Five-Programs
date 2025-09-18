@@ -187,3 +187,4 @@ echo I
 echo I=0
 echo $I
 help let
+(( I += 10 ))
