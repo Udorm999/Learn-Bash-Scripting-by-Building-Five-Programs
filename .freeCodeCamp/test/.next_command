@@ -258,3 +258,5 @@ touch five.sh
 chmod +x five.sh
 ls --color=auto
 nano five.sh
+__vsc_prompt_cmd_original
+nano five.sh
