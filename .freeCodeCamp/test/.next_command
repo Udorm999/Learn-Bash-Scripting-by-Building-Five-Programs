@@ -69,3 +69,4 @@ touch countdown.sh
 ls --color=auto
 chmod +x countdown.sh
 nano countdown.sh
+nano countdown.sh
