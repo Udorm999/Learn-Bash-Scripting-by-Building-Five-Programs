@@ -85,3 +85,4 @@ nano countdown.sh
 nano countdown.sh
 nano countdown.sh
 ./countdown.sh arg1
+./countdown.sh
