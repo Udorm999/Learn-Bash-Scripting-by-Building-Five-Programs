@@ -283,3 +283,6 @@ history -a
 type psql
 echo $PWD >> /workspace/project/.freeCodeCamp/test/.cwd
 history -a
+type ./five.sh
+echo $PWD >> /workspace/project/.freeCodeCamp/test/.cwd
+history -a
