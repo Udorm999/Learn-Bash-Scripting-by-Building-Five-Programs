@@ -144,3 +144,4 @@ ls --color=auto /bin
 man
 man man
 man sleep
+sleep 3
