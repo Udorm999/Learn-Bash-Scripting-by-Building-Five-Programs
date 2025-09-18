@@ -180,3 +180,5 @@ echo
 echo 1
 echo I=0
 echo $I
+{{ I++ }}
+(( I++ ))
