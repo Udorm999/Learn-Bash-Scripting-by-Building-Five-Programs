@@ -44,3 +44,5 @@ touch questionnaire.sh
 sh questionnaire.sh
 bash questionnaire.sh
 which bash
+./questonnaire.sh
+./questionnaire.sh
