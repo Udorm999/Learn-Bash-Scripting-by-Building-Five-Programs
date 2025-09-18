@@ -272,3 +272,4 @@ read
 type read
 tpr if
 type if
+type then
