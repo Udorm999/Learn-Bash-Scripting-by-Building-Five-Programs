@@ -268,3 +268,5 @@ clear
 help
 help type
 type echo
+read
+type read
