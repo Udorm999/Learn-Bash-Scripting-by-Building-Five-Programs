@@ -41,3 +41,4 @@ ls --color=auto
 rm questionaire.sh
 ls --color=auto
 touch questionnaire.sh
+sh questionnaire.sh
