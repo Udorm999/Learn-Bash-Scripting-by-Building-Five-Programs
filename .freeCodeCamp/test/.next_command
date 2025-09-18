@@ -70,3 +70,5 @@ ls --color=auto
 chmod +x countdown.sh
 nano countdown.sh
 nano countdown.sh
+echo $*
+nano countdown.sh
