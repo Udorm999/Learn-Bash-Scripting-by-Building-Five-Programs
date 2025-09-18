@@ -66,3 +66,5 @@ echo -e \n~~ Questionnaire ~~ \n
 ./questionnaire.sh
 ./questionnaire.sh
 touch countdown.sh
+ls --color=auto
+chmod +x countdown.sh
