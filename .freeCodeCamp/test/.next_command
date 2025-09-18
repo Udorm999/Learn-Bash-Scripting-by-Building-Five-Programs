@@ -261,3 +261,4 @@ nano five.sh
 __vsc_prompt_cmd_original
 nano five.sh
 nano five.sh
+./five.sh
