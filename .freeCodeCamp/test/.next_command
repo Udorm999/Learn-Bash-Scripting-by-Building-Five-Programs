@@ -168,3 +168,4 @@ nano bingo.sh
 ./bingo.sh
 printen
 printenv
+echo $LANG
