@@ -188,3 +188,6 @@ echo I=0
 echo $I
 help let
 (( I += 10 ))
+echo I
+echi $I
+echo $I
