@@ -60,3 +60,4 @@ ls --color=auto -l
 echo --help
 man
 man echo
+echo -e \n~~ Questionnaire ~~ \n
