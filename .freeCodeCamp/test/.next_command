@@ -166,3 +166,5 @@ nano bingo.sh
 nano bingo.sh
 nano bingo.sh
 ./bingo.sh
+printen
+printenv
