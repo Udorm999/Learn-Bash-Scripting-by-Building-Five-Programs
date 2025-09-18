@@ -274,3 +274,12 @@ tpr if
 type if
 type then
 type bash
+bash
+echo $PWD >> /workspace/project/.freeCodeCamp/test/.cwd
+history -a
+bash psql
+echo $PWD >> /workspace/project/.freeCodeCamp/test/.cwd
+history -a
+type psql
+echo $PWD >> /workspace/project/.freeCodeCamp/test/.cwd
+history -a
